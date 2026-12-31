@@ -26,3 +26,4 @@ jobs:
           keep_minimum_runs: 0
           delete_workflow_by_state_pattern: "ALL"
           delete_run_by_conclusion_pattern: "ALL"
+# 备注：本文件用于每周签到续期（每 7 天内运行一次，重置 "Get Hot News" 试用期并清理旧运行记录）
