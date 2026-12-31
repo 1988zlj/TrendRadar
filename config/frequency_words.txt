@@ -24,9 +24,10 @@
 /\bGemini\b/
 /\bDeepSeek\b/
 开源
-免费
+/(免费|白嫖|限免).*(AI|模型|API|OpenAI|Claude|Gemini|DeepSeek|Agent|MCP|工具|算力|额度)/
 /\bAPI\b/
-降价
+/(AI|模型|API|OpenAI|Claude|Gemini|DeepSeek|Agent|MCP|工具|算力|额度).*(免费|白嫖|限免|降价|涨价|调价)/
+/(降价|涨价|调价).*(AI|模型|API|OpenAI|Claude|Gemini|DeepSeek|Agent|MCP|算力|额度)/
 内测
 /\bAgent\b/
 /\bMCP\b/
